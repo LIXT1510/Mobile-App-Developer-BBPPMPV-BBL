@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FABS – Folder Arsip Bukti SKP</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ==================== POPUP WELCOME ==================== -->
+<div id="popup-overlay" class="popup-overlay">
+  <div class="popup-box">
+    <div class="popup-logo-wrap">
+      <img src="assets/logo-fabs.jpg" alt="FABS – Folder Arsip Bukti SKP" class="popup-logo-img"/>
+    </div>
+    <h2>Selamat Datang di <span>FABS</span></h2>
+    <p>Akses dan pantau arsip bukti kinerja BBPPMPV BBL dalam satu tempat terpadu.</p>
+    <button class="btn-masuk" onclick="closePopup()">
+      <i class="fa-solid fa-right-to-bracket"></i> Masuk ke Dashboard
+    </button>
+  </div>
+</div>
+
+<!-- ==================== WRAPPER ==================== -->
+<div class="wrapper" id="main-wrapper" style="display:none;">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="sidebar-logo-brand" onclick="showPage('dashboard')" style="cursor:pointer;">
+        <div class="fabs-icon-box">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+        <div>
+          <div class="sl-title">FABS</div>
+          <div class="sl-sub">Folder Arsip Bukti SKP</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li class="nav-item active" onclick="showPage('dashboard', this)">
+          <i class="fa-solid fa-house"></i>
+          <span>Dashboard</span>
+        </li>
+
+        <!-- SAKIP -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-sakip', this)">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>SAKIP</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-sakip">
+          <li onclick="showDrive('SAKIP','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('SAKIP','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('SAKIP','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('SAKIP','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('SAKIP','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+
+        <!-- RBI -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-rbi', this)">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>RBI</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-rbi">
+          <li onclick="showDrive('RBI','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('RBI','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('RBI','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('RBI','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('RBI','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+
+        <!-- PENUGASAN PIMPINAN -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-pp', this)">
+          <i class="fa-solid fa-user-tie"></i>
+          <span>Penugasan Pimpinan</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-pp">
+          <li onclick="showDrive('Penugasan Pimpinan','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('Penugasan Pimpinan','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('Penugasan Pimpinan','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('Penugasan Pimpinan','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('Penugasan Pimpinan','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+
+        <!-- PENGEMBANGAN KOMPETENSI SDM -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-pksdm', this)">
+          <i class="fa-solid fa-users-gear"></i>
+          <span>Pengembangan Kompetensi SDM</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-pksdm">
+          <li onclick="showDrive('Pengembangan Kompetensi SDM','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('Pengembangan Kompetensi SDM','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('Pengembangan Kompetensi SDM','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('Pengembangan Kompetensi SDM','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('Pengembangan Kompetensi SDM','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+
+        <!-- IKPA -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-ikpa', this)">
+          <i class="fa-solid fa-wallet"></i>
+          <span>IKPA</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-ikpa">
+          <li onclick="showDrive('IKPA','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('IKPA','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('IKPA','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('IKPA','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('IKPA','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+
+        <!-- EKA -->
+        <li class="nav-item has-dropdown" onclick="toggleDropdown('dd-eka', this)">
+          <i class="fa-solid fa-clipboard-check"></i>
+          <span>EKA</span>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </li>
+        <ul class="sub-menu" id="dd-eka">
+          <li onclick="showDrive('EKA','TW I')"><i class="fa-solid fa-folder"></i> TW I</li>
+          <li onclick="showDrive('EKA','TW II')"><i class="fa-solid fa-folder"></i> TW II</li>
+          <li onclick="showDrive('EKA','TW III')"><i class="fa-solid fa-folder"></i> TW III</li>
+          <li onclick="showDrive('EKA','TW IV')"><i class="fa-solid fa-folder"></i> TW IV</li>
+          <li onclick="showDrive('EKA','Tahunan')"><i class="fa-solid fa-folder"></i> Tahunan</li>
+        </ul>
+      </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+      <i class="fa-solid fa-building-columns"></i>
+      <span>BBPPMPV BBL</span>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+
+    <!-- TOPBAR (tanpa notifikasi & profil) -->
+    <header class="topbar">
+      <button class="toggle-btn" onclick="toggleSidebar()" title="Toggle Sidebar">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="topbar-brand" onclick="showPage('dashboard')" style="cursor:pointer;">
+        <div class="kemendikbud-badge">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="topbar-brand-text">
+          <small>Kementerian Pendidikan Dasar</small>
+          <small>dan Menengah</small>
+        </div>
+        <div class="divider-v"></div>
+        <strong>BBPPMPV BBL</strong>
+      </div>
+
+      <!-- SEARCH BAR DENGAN AUTOCOMPLETE DROPDOWN -->
+      <div class="topbar-search-container">
+        <div class="topbar-search" id="topbar-search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input"
+            placeholder="Cari dokumen, file, atau folder (misal: SAKIP, Laporan, TW IV)..."
+            autocomplete="off"/>
+          <button id="search-clear-btn" class="search-clear-btn" style="display:none;" onclick="clearSearchInput()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <!-- LIVE SUGGESTIONS DROPDOWN -->
+        <div class="search-suggestions-dropdown" id="search-suggestions"></div>
+      </div>
+    </header>
+
+    <!-- ==================== HALAMAN DASHBOARD ==================== -->
+    <div class="page active" id="page-dashboard">
+
+      <!-- HERO BANNER -->
+      <div class="hero-banner">
+        <div class="hero-text">
+          <h1>Selamat Datang di FABS</h1>
+          <p>Akses dan pantau arsip bukti kinerja dalam satu tempat.</p>
+        </div>
+        <div class="hero-logo-wrap">
+          <img src="assets/logo-fabs.jpg" alt="FABS" class="hero-fabs-logo"/>
+        </div>
+      </div>
+
+      <!-- KATEGORI UTAMA -->
+      <div class="kategori-grid">
+        <div class="kategori-card" onclick="toggleDropdown('dd-sakip'); scrollToNav('dd-sakip')">
+          <div class="kategori-icon blue"><i class="fa-solid fa-chart-line"></i></div>
+          <span>SAKIP</span>
+        </div>
+        <div class="kategori-card" onclick="toggleDropdown('dd-rbi'); scrollToNav('dd-rbi')">
+          <div class="kategori-icon orange"><i class="fa-solid fa-shield-halved"></i></div>
+          <span>RBI</span>
+        </div>
+        <div class="kategori-card" onclick="toggleDropdown('dd-pp'); scrollToNav('dd-pp')">
+          <div class="kategori-icon green"><i class="fa-solid fa-user-tie"></i></div>
+          <span>Penugasan Pimpinan</span>
+        </div>
+        <div class="kategori-card" onclick="toggleDropdown('dd-pksdm'); scrollToNav('dd-pksdm')">
+          <div class="kategori-icon teal"><i class="fa-solid fa-users-gear"></i></div>
+          <span>Pengembangan Kompetensi SDM</span>
+        </div>
+        <div class="kategori-card" onclick="toggleDropdown('dd-ikpa'); scrollToNav('dd-ikpa')">
+          <div class="kategori-icon purple"><i class="fa-solid fa-wallet"></i></div>
+          <span>IKPA</span>
+        </div>
+        <div class="kategori-card" onclick="toggleDropdown('dd-eka'); scrollToNav('dd-eka')">
+          <div class="kategori-icon darkblue"><i class="fa-solid fa-clipboard-check"></i></div>
+          <span>EKA</span>
+        </div>
+      </div>
+
+      <!-- AKSES ARSIP -->
+      <div class="section-header">
+        <h3><i class="fa-solid fa-folder-open"></i> Akses Arsip</h3>
+        <a href="javascript:void(0)" onclick="bukaSemuaFolder()" class="lihat-semua">Lihat Semua »</a>
+      </div>
+      <div class="folder-grid">
+        <div class="folder-card" onclick="showDrive('SAKIP','TW I')">
+          <i class="fa-solid fa-folder"></i>
+          <span>TW I</span>
+          <button><i class="fa-solid fa-eye"></i> Lihat dokumen</button>
+        </div>
+        <div class="folder-card" onclick="showDrive('SAKIP','TW II')">
+          <i class="fa-solid fa-folder"></i>
+          <span>TW II</span>
+          <button><i class="fa-solid fa-eye"></i> Lihat dokumen</button>
+        </div>
+        <div class="folder-card" onclick="showDrive('SAKIP','TW III')">
+          <i class="fa-solid fa-folder"></i>
+          <span>TW III</span>
+          <button><i class="fa-solid fa-eye"></i> Lihat dokumen</button>
+        </div>
+        <div class="folder-card" onclick="showDrive('SAKIP','TW IV')">
+          <i class="fa-solid fa-folder"></i>
+          <span>TW IV</span>
+          <button><i class="fa-solid fa-eye"></i> Lihat dokumen</button>
+        </div>
+        <div class="folder-card" onclick="showDrive('SAKIP','Tahunan')">
+          <i class="fa-solid fa-folder"></i>
+          <span>Tahunan</span>
+          <button><i class="fa-solid fa-eye"></i> Lihat dokumen</button>
+        </div>
+      </div>
+
+      <!-- AKTIVITAS TERBARU (full width, tanpa Akses Cepat) -->
+      <div class="aktivitas-box">
+        <div class="section-header">
+          <h3><i class="fa-solid fa-clock-rotate-left"></i> Aktivitas Terbaru</h3>
+          <a href="javascript:void(0)" onclick="bukaPencarianKatalog('')" class="lihat-semua">Lihat Semua »</a>
+        </div>
+        <div class="aktivitas-list">
+          <div class="aktivitas-item" onclick="bukaDokumenById(1)">
+            <i class="fa-solid fa-file-pdf text-red"></i>
+            <div class="act-info">
+              <strong>Laporan Kinerja TW IV 2025.pdf</strong>
+              <small>28 Nov 2025 • SAKIP</small>
+            </div>
+            <span class="badge-tag">TW IV</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+          <div class="aktivitas-item" onclick="bukaDokumenById(2)">
+            <i class="fa-solid fa-file-pdf text-red"></i>
+            <div class="act-info">
+              <strong>Dokumen Pendukung SAKIP.pdf</strong>
+              <small>27 Nov 2025 • SAKIP</small>
+            </div>
+            <span class="badge-tag">TW IV</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+          <div class="aktivitas-item" onclick="bukaDokumenById(3)">
+            <i class="fa-solid fa-file-excel text-green"></i>
+            <div class="act-info">
+              <strong>Rencana Aksi 2026.xlsx</strong>
+              <small>26 Nov 2025 • RBI</small>
+            </div>
+            <span class="badge-tag">TW I</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+          <div class="aktivitas-item" onclick="bukaDokumenById(4)">
+            <i class="fa-solid fa-file-pdf text-red"></i>
+            <div class="act-info">
+              <strong>Notula Rapat Koordinasi FABS.pdf</strong>
+              <small>25 Nov 2025 • Penugasan Pimpinan</small>
+            </div>
+            <span class="badge-tag">TW IV</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+          <div class="aktivitas-item" onclick="bukaDokumenById(5)">
+            <i class="fa-solid fa-file-pdf text-red"></i>
+            <div class="act-info">
+              <strong>Laporan Realisasi Anggaran & IKPA TW III.pdf</strong>
+              <small>15 Okt 2025 • IKPA</small>
+            </div>
+            <span class="badge-tag">TW III</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+          <div class="aktivitas-item" onclick="bukaDokumenById(6)">
+            <i class="fa-solid fa-file-pdf text-red"></i>
+            <div class="act-info">
+              <strong>Sertifikat Pelatihan Pengembangan Kompetensi.pdf</strong>
+              <small>20 Agu 2025 • Pengembangan Kompetensi SDM</small>
+            </div>
+            <span class="badge-tag">TW II</span>
+            <button class="btn-view-inline"><i class="fa-solid fa-eye"></i> View</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== HALAMAN HASIL PENCARIAN ==================== -->
+    <div class="page" id="page-search">
+      <div class="search-page-header">
+        <button class="btn-back" onclick="showPage('dashboard')">
+          <i class="fa-solid fa-arrow-left"></i> Kembali ke Dashboard
+        </button>
+        <div class="search-title-summary">
+          <h2>Hasil Pencarian: "<span id="search-query-label"></span>"</h2>
+          <span class="search-count-badge" id="search-count-badge">0 item ditemukan</span>
+        </div>
+      </div>
+
+      <!-- FILTER -->
+      <div class="search-filter-bar">
+        <div class="filter-group">
+          <label><i class="fa-solid fa-filter"></i> Kategori:</label>
+          <select id="filter-kategori" onchange="applyFilters()">
+            <option value="ALL">Semua Kategori</option>
+            <option value="SAKIP">SAKIP</option>
+            <option value="RBI">RBI</option>
+            <option value="Penugasan Pimpinan">Penugasan Pimpinan</option>
+            <option value="Pengembangan Kompetensi SDM">Pengembangan Kompetensi SDM</option>
+            <option value="IKPA">IKPA</option>
+            <option value="EKA">EKA</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label><i class="fa-solid fa-calendar-days"></i> Periode:</label>
+          <select id="filter-periode" onchange="applyFilters()">
+            <option value="ALL">Semua Periode</option>
+            <option value="TW I">TW I</option>
+            <option value="TW II">TW II</option>
+            <option value="TW III">TW III</option>
+            <option value="TW IV">TW IV</option>
+            <option value="Tahunan">Tahunan</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label><i class="fa-solid fa-file"></i> Tipe:</label>
+          <select id="filter-tipe" onchange="applyFilters()">
+            <option value="ALL">Semua Tipe</option>
+            <option value="pdf">PDF</option>
+            <option value="excel">Excel</option>
+            <option value="word">Word</option>
+            <option value="folder">Folder Drive</option>
+          </select>
+        </div>
+        <div class="filter-tab-buttons">
+          <button class="filter-tab active" data-tab="all" onclick="setSearchTab('all', this)">Semua</button>
+          <button class="filter-tab" data-tab="dokumen" onclick="setSearchTab('dokumen', this)">File</button>
+          <button class="filter-tab" data-tab="folder" onclick="setSearchTab('folder', this)">Folder</button>
+        </div>
+      </div>
+
+      <div id="search-results-container" class="search-results-list"></div>
+    </div>
+
+    <!-- ==================== HALAMAN DRIVE EMBED VIEWER ==================== -->
+    <div class="page" id="page-drive">
+      <div class="drive-header">
+        <button class="btn-back" onclick="showPage('dashboard')">
+          <i class="fa-solid fa-arrow-left"></i> Kembali
+        </button>
+        <div class="breadcrumb">
+          <span onclick="showPage('dashboard')" style="cursor:pointer;">Dashboard</span>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span id="bc-kategori">SAKIP</span>
+          <i class="fa-solid fa-chevron-right"></i>
+          <span id="bc-periode">TW I</span>
+        </div>
+      </div>
+
+      <div class="drive-title-bar">
+        <i class="fa-solid fa-folder-open"></i>
+        <h2 id="drive-title">SAKIP – TW I</h2>
+        <a id="drive-open-link" href="#" target="_blank" class="btn-open-drive">
+          <i class="fa-brands fa-google-drive"></i> Buka di Google Drive
+        </a>
+      </div>
+
+      <div class="drive-embed-wrapper">
+        <div class="drive-loading" id="drive-loading">
+          <i class="fa-solid fa-spinner fa-spin"></i>
+          <p>Memuat Google Drive...</p>
+        </div>
+
+        <!-- iframe embed folder Drive -->
+        <iframe id="drive-iframe" src="" frameborder="0" allowfullscreen></iframe>
+
+        <!-- Muncul jika folder kosong atau link belum diisi -->
+        <div class="no-drive-msg" id="no-drive-msg" style="display:none;">
+          <i class="fa-solid fa-folder-open" style="color:var(--accent);"></i>
+          <h3>Link Google Drive Belum Diisi</h3>
+          <p>Silakan isi link Google Drive untuk <strong id="no-drive-label"></strong> di file <code>drive-config.js</code>.</p>
+        </div>
+
+        <!-- Muncul jika folder tidak dapat dimuat (404 / folder kosong / akses ditolak) -->
+        <div class="drive-error-msg" id="drive-error-msg" style="display:none;">
+          <div class="drive-error-card">
+            <!-- Header gradient -->
+            <div class="dec-header">
+              <div class="dec-folder-anim">
+                <i class="fa-solid fa-folder-open" style="color:var(--accent);"></i>
+              </div>
+              <h3>Folder Tidak Dapat Ditampilkan</h3>
+              <p class="dec-subtitle">
+                Folder <strong id="err-kategori"></strong> – <strong id="err-periode"></strong>
+                mungkin <em>kosong</em> atau belum dapat diakses melalui pratinjau.
+              </p>
+              <span class="dec-badge"><i class="fa-solid fa-circle-info"></i> &nbsp;Folder tetap dapat dibuka di Google Drive</span>
+            </div>
+
+            <!-- Body -->
+            <div class="dec-body-content">
+              <div class="dec-tips">
+                <div class="dec-tips-title"><i class="fa-solid fa-lightbulb"></i> &nbsp;Kemungkinan penyebab:</div>
+                <span><i class="fa-solid fa-check-circle"></i> Folder masih kosong (belum ada file yang diunggah)</span>
+                <span><i class="fa-solid fa-check-circle"></i> Folder belum di-share ke publik ("Anyone with the link")</span>
+                <span><i class="fa-solid fa-check-circle"></i> Koneksi sementara tidak stabil</span>
+              </div>
+
+              <div class="dec-actions">
+                <a id="err-open-btn" href="#" target="_blank" class="btn-err-drive">
+                  <i class="fa-brands fa-google-drive"></i> Buka Langsung di Google Drive
+                </a>
+                <button class="btn-err-back" onclick="showPage('dashboard')">
+                  <i class="fa-solid fa-house"></i> Kembali ke Dashboard
+                </button>
+              </div>
+            </div>
+
+            <div class="dec-note">
+              <i class="fa-solid fa-circle-info"></i>
+              Klik tombol biru di atas untuk membuka folder langsung di tab Google Drive baru.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end main-content -->
+</div><!-- end wrapper -->
+
+<!-- ==================== MODAL PREVIEW DOKUMEN ==================== -->
+<div id="doc-modal" class="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-title-wrap">
+        <i id="modal-doc-icon" class="fa-solid fa-file-pdf text-red"></i>
+        <div>
+          <h3 id="modal-doc-title">Nama Dokumen</h3>
+          <span id="modal-doc-meta">Kategori • Periode</span>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a id="modal-doc-open" href="#" target="_blank" class="btn-modal-open">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka di Drive
+        </a>
+        <button class="btn-modal-close" onclick="closeDocModal()" title="Tutup">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="drive-loading" id="modal-loading" style="display:none;">
+        <i class="fa-solid fa-spinner fa-spin"></i>
+        <p>Memuat Google Drive...</p>
+      </div>
+      <iframe id="modal-doc-iframe" src="" frameborder="0"
+        onload="document.getElementById('modal-loading').style.display='none';this.style.display='block'"></iframe>
+      <div id="modal-doc-placeholder" class="modal-placeholder"></div>
+    </div>
+  </div>
+</div>
+
+<script src="drive-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
