@@ -1,0 +1,2402 @@
+[
+  {
+    "id": 1,
+    "nomor": "101",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 2,
+    "nomor": "102",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 3,
+    "nomor": "103",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 4,
+    "nomor": "104",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 5,
+    "nomor": "105",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 6,
+    "nomor": "106",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 7,
+    "nomor": "107",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 8,
+    "nomor": "108",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 9,
+    "nomor": "109",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 10,
+    "nomor": "110",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 11,
+    "nomor": "111",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 12,
+    "nomor": "112",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 13,
+    "nomor": "113",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 14,
+    "nomor": "114",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 15,
+    "nomor": "115",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 16,
+    "nomor": "116",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 17,
+    "nomor": "117",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 18,
+    "nomor": "118",
+    "lantai": 1,
+    "tipe": "DELUXE",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 19,
+    "nomor": "119",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 20,
+    "nomor": "120",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 21,
+    "nomor": "121",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 22,
+    "nomor": "122",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 23,
+    "nomor": "123",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 24,
+    "nomor": "124",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 25,
+    "nomor": "125",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 26,
+    "nomor": "126",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 27,
+    "nomor": "127",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 28,
+    "nomor": "128",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 29,
+    "nomor": "129",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 30,
+    "nomor": "130",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 31,
+    "nomor": "131",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 32,
+    "nomor": "132",
+    "lantai": 1,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 33,
+    "nomor": "201",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 34,
+    "nomor": "202",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 35,
+    "nomor": "203",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 36,
+    "nomor": "204",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 37,
+    "nomor": "205",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 38,
+    "nomor": "206",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 39,
+    "nomor": "207",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 40,
+    "nomor": "208",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 41,
+    "nomor": "209",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 42,
+    "nomor": "210",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 43,
+    "nomor": "211",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 44,
+    "nomor": "212",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 45,
+    "nomor": "213",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 46,
+    "nomor": "214",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 47,
+    "nomor": "215",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 48,
+    "nomor": "216",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 49,
+    "nomor": "217",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 50,
+    "nomor": "218",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 51,
+    "nomor": "219",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 52,
+    "nomor": "220",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 53,
+    "nomor": "221",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 54,
+    "nomor": "222",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 55,
+    "nomor": "223",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 56,
+    "nomor": "224",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 57,
+    "nomor": "225",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 58,
+    "nomor": "226",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 59,
+    "nomor": "227",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 60,
+    "nomor": "228",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 61,
+    "nomor": "229",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 62,
+    "nomor": "230",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 63,
+    "nomor": "231",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 64,
+    "nomor": "232",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 65,
+    "nomor": "233",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 66,
+    "nomor": "234",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 67,
+    "nomor": "235",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 68,
+    "nomor": "236",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 69,
+    "nomor": "237",
+    "lantai": 2,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 70,
+    "nomor": "238",
+    "lantai": 2,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 71,
+    "nomor": "239",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 72,
+    "nomor": "240",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 73,
+    "nomor": "241",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 74,
+    "nomor": "242",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 75,
+    "nomor": "243",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 76,
+    "nomor": "244",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 77,
+    "nomor": "245",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 78,
+    "nomor": "246",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 79,
+    "nomor": "247",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 80,
+    "nomor": "248",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 81,
+    "nomor": "249",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 82,
+    "nomor": "250",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 83,
+    "nomor": "251",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 84,
+    "nomor": "252",
+    "lantai": 2,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 85,
+    "nomor": "301",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 86,
+    "nomor": "302",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 87,
+    "nomor": "303",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 88,
+    "nomor": "304",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 89,
+    "nomor": "305",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 90,
+    "nomor": "306",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 91,
+    "nomor": "307",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 92,
+    "nomor": "308",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 93,
+    "nomor": "309",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 94,
+    "nomor": "310",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 95,
+    "nomor": "311",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 96,
+    "nomor": "312",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 97,
+    "nomor": "313",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 98,
+    "nomor": "314",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 99,
+    "nomor": "315",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 100,
+    "nomor": "316",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 101,
+    "nomor": "317",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 102,
+    "nomor": "318",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 103,
+    "nomor": "319",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 104,
+    "nomor": "320",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 105,
+    "nomor": "321",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 106,
+    "nomor": "322",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 107,
+    "nomor": "323",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 108,
+    "nomor": "324",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 109,
+    "nomor": "325",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 110,
+    "nomor": "326",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 111,
+    "nomor": "327",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 112,
+    "nomor": "328",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 113,
+    "nomor": "329",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 114,
+    "nomor": "330",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 115,
+    "nomor": "331",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 116,
+    "nomor": "332",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 117,
+    "nomor": "333",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 118,
+    "nomor": "334",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 119,
+    "nomor": "335",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 120,
+    "nomor": "336",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 121,
+    "nomor": "337",
+    "lantai": 3,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 122,
+    "nomor": "338",
+    "lantai": 3,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 123,
+    "nomor": "339",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 124,
+    "nomor": "340",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 125,
+    "nomor": "341",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 126,
+    "nomor": "342",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 127,
+    "nomor": "343",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 128,
+    "nomor": "344",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 129,
+    "nomor": "345",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 130,
+    "nomor": "346",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 131,
+    "nomor": "347",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 132,
+    "nomor": "348",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 133,
+    "nomor": "349",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 134,
+    "nomor": "350",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 135,
+    "nomor": "351",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 136,
+    "nomor": "352",
+    "lantai": 3,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 137,
+    "nomor": "401",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 138,
+    "nomor": "402",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 139,
+    "nomor": "403",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 140,
+    "nomor": "404",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 141,
+    "nomor": "405",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 142,
+    "nomor": "406",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 143,
+    "nomor": "407",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 144,
+    "nomor": "408",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 145,
+    "nomor": "409",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 146,
+    "nomor": "410",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 147,
+    "nomor": "411",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 148,
+    "nomor": "412",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 149,
+    "nomor": "413",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 150,
+    "nomor": "414",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 151,
+    "nomor": "415",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 152,
+    "nomor": "416",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 153,
+    "nomor": "417",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 154,
+    "nomor": "418",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 155,
+    "nomor": "419",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 156,
+    "nomor": "420",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 157,
+    "nomor": "421",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 158,
+    "nomor": "422",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 159,
+    "nomor": "423",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 160,
+    "nomor": "424",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 161,
+    "nomor": "425",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 162,
+    "nomor": "426",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 163,
+    "nomor": "427",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 164,
+    "nomor": "428",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 165,
+    "nomor": "429",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 166,
+    "nomor": "430",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 167,
+    "nomor": "431",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 168,
+    "nomor": "432",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 169,
+    "nomor": "433",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 170,
+    "nomor": "434",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 171,
+    "nomor": "435",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 172,
+    "nomor": "436",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 173,
+    "nomor": "437",
+    "lantai": 4,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 174,
+    "nomor": "438",
+    "lantai": 4,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 175,
+    "nomor": "439",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 176,
+    "nomor": "440",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 177,
+    "nomor": "441",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 178,
+    "nomor": "442",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 179,
+    "nomor": "443",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 180,
+    "nomor": "444",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 181,
+    "nomor": "445",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 182,
+    "nomor": "446",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 183,
+    "nomor": "447",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 184,
+    "nomor": "448",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 185,
+    "nomor": "449",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 186,
+    "nomor": "450",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 187,
+    "nomor": "451",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 188,
+    "nomor": "452",
+    "lantai": 4,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 189,
+    "nomor": "501",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 190,
+    "nomor": "502",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 191,
+    "nomor": "503",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 192,
+    "nomor": "504",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 193,
+    "nomor": "505",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 194,
+    "nomor": "506",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 195,
+    "nomor": "507",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 196,
+    "nomor": "508",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 197,
+    "nomor": "509",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 198,
+    "nomor": "510",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 199,
+    "nomor": "511",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 200,
+    "nomor": "512",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 201,
+    "nomor": "513",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 202,
+    "nomor": "514",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 203,
+    "nomor": "515",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 204,
+    "nomor": "516",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 205,
+    "nomor": "517",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 206,
+    "nomor": "518",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 207,
+    "nomor": "519",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 208,
+    "nomor": "520",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 209,
+    "nomor": "521",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 210,
+    "nomor": "522",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 211,
+    "nomor": "523",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 212,
+    "nomor": "524",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 213,
+    "nomor": "525",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 214,
+    "nomor": "526",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 215,
+    "nomor": "527",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 216,
+    "nomor": "528",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 217,
+    "nomor": "529",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 218,
+    "nomor": "530",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 219,
+    "nomor": "531",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 220,
+    "nomor": "532",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 221,
+    "nomor": "533",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 222,
+    "nomor": "534",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 223,
+    "nomor": "535",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 224,
+    "nomor": "536",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Sebayak",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 225,
+    "nomor": "537",
+    "lantai": 5,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 226,
+    "nomor": "538",
+    "lantai": 5,
+    "tipe": "VIP",
+    "asrama": null,
+    "kapasitas": 2,
+    "foto": "assets/images/vip.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 227,
+    "nomor": "539",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 228,
+    "nomor": "540",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 229,
+    "nomor": "541",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 230,
+    "nomor": "542",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 231,
+    "nomor": "543",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 232,
+    "nomor": "544",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 233,
+    "nomor": "545",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 234,
+    "nomor": "546",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 235,
+    "nomor": "547",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 236,
+    "nomor": "548",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 237,
+    "nomor": "549",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 238,
+    "nomor": "550",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "terisi"
+  },
+  {
+    "id": 239,
+    "nomor": "551",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  },
+  {
+    "id": 240,
+    "nomor": "552",
+    "lantai": 5,
+    "tipe": "DELUXE",
+    "asrama": "Deli",
+    "kapasitas": 2,
+    "foto": "assets/images/deluxe.jpg",
+    "status": "tersedia"
+  }
+]
