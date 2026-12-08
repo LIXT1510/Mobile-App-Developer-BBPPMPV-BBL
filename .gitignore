@@ -4,4 +4,3 @@ build/
 *.iml
 .flutter-plugins*
 .packages
-pubspec.lock
