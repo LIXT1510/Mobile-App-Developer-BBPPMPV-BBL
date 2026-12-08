@@ -1,7 +1,6 @@
-.dart_tool/
-build/
+﻿.dart_tool/
 .idea/
 *.iml
+build/
 .flutter-plugins*
 .packages
-pubspec.lock
